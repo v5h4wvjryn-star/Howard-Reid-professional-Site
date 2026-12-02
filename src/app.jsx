@@ -644,7 +644,7 @@
          tagline: "Technology Executive | AI Systems & Governance | Private Equity Portfolio Technology | Enterprise PMO & M&A Integration | Cloud & Cybersecurity",
          profileImageUrl: "./IMG_9551.jpeg",
 
-         story: "I'm a technology executive with 27+ years of experience leading enterprise IT strategy, infrastructure modernization, cybersecurity transformation, and operational governance across complex multi-company environments.\n\nMy background includes supporting 27+ private equity portfolio companies, building enterprise PMO and ITSM functions, leading M&A technology integration, and delivering measurable business outcomes including $5M+ annual cost synergies, $750K annual cloud savings, and 35% infrastructure cost reductions.\n\nMore recently I've been building AI systems hands-on — production multi-agent architectures, formal governance frameworks defining what autonomous agents may decide and when they must escalate, and protocol-level tooling connecting AI to existing business applications. I approach AI the same way I approach any enterprise platform: with attention to authority, auditability, and cost, because those are what determine whether it survives contact with a real organization.\n\nI specialize in helping organizations improve execution discipline, reduce technology risk, modernize infrastructure, and align IT investments with business growth.",
+         story: "I'm a technology executive with 27+ years of experience leading enterprise IT strategy, infrastructure modernization, cybersecurity transformation, and operational governance across complex multi-company environments.\n\nToday I lead strategy and business operations at Fivestone Technologies, a Fort Worth managed IT and AV integration company, where I'm building the service packaging, client onboarding, and automation foundation that lets the business scale beyond its founders.\n\nMy background includes supporting 27+ private equity portfolio companies, building enterprise PMO and ITSM functions, leading M&A technology integration, and delivering measurable business outcomes including $5M+ annual cost synergies, $750K annual cloud savings, and 35% infrastructure cost reductions.\n\nMore recently I've been building AI systems hands-on — production multi-agent architectures, formal governance frameworks defining what autonomous agents may decide and when they must escalate, and protocol-level tooling connecting AI to existing business applications. I approach AI the same way I approach any enterprise platform: with attention to authority, auditability, and cost, because those are what determine whether it survives contact with a real organization.\n\nI specialize in helping organizations improve execution discipline, reduce technology risk, modernize infrastructure, and align IT investments with business growth.",
 
          executiveImpact: [
            "Delivered $5M+ annual cost synergies through M&A integration",
@@ -723,7 +723,17 @@
          ],
 
          experience: [
-          { period: "SEP 2024 - PRESENT", role: "Independent Technology Executive & Strategic Advisor", company: "Independent — Private Equity & Multi-Company Advisory", location: "DALLAS–FORT WORTH, TX",
+          { period: "OCT 2026 - PRESENT", role: "Director of Strategy & Business Operations", company: "Fivestone Technologies (a Wilks Brothers company)", location: "FORT WORTH, TX",
+            description: "Brought on to help a young managed IT (MSP) and AV integration company grow from founder-led and reactive into a process-driven business that can scale. I own how Fivestone packages and prices its services, how new clients are brought on and supported, and where AI and automation can take manual work out of the operation. Fivestone serves commercial, industrial, mixed-use property, and small and mid-sized business clients across Texas.",
+            highlights: [
+              "Delivered the operational foundation: a full service catalog, a detailed SLA matrix, and a pricing framework spanning managed IT, infrastructure, and managed AV.",
+              "Defining the go-to-market strategy and service packaging across managed IT, AV integration, Crestron automation, and smart buildings, with tiered plans and standard proposal and SOW templates so every deal does not start from scratch.",
+              "Designing a standard client onboarding playbook, escalation paths, and SOP library so every engagement is delivered the same way, no matter who sold it.",
+              "Building out ConnectWise (PSA, RMM, CPQ) workflows for ticketing, agreements, billing triggers, and reporting, giving leadership real-time visibility into pipeline, service delivery, and client health.",
+              "Applying AI and low-code automation across the client lifecycle, from quoting through onboarding, service delivery, and renewals, to reduce manual effort and dependence on the founders."
+            ]
+          },
+          { period: "SEP 2024 - OCT 2026", role: "Independent Technology Executive & Strategic Advisor", company: "Independent — Private Equity & Multi-Company Advisory", location: "DALLAS–FORT WORTH, TX",
             description: "Provide executive-level technology leadership, modernization strategy, and governance development across multiple organizations and portfolio environments, maintaining continuous enterprise leadership engagement.",
             highlights: [
               "Delivered modernization and governance initiatives improving operational readiness across private equity portfolio environments",
@@ -1603,7 +1613,7 @@
                          Let's <span className="text-indigo-600 dark:text-indigo-400">Connect</span>
                        </h2>
                        <p className="text-lg text-gray-600 dark:text-gray-300 mb-12">
-                         Open to senior technology leadership roles &mdash; Director through CIO &mdash; focused on private equity portfolio operations, AI strategy and governance, enterprise PMO, M&amp;A integration, and infrastructure modernization.
+                         Currently Director of Strategy &amp; Business Operations at Fivestone Technologies. Always glad to connect on AI strategy and governance, MSP and service operations, private equity portfolio technology, M&amp;A integration, and infrastructure modernization.
                        </p>
 
                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 justify-center items-stretch max-w-3xl mx-auto">
