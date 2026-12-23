@@ -723,7 +723,7 @@
          ],
 
          experience: [
-          { period: "OCT 2026 - PRESENT", role: "Director of Strategy & Business Operations", company: "Fivestone Technologies (a Wilks Brothers company)", location: "FORT WORTH, TX",
+          { period: "OCT 2026 - PRESENT", role: "Director of Strategy & Business Operations", company: "Fivestone Technologies", location: "FORT WORTH, TX",
             description: "Brought on to help a young managed IT (MSP) and AV integration company grow from founder-led and reactive into a process-driven business that can scale. I own how Fivestone packages and prices its services, how new clients are brought on and supported, and where AI and automation can take manual work out of the operation. Fivestone serves commercial, industrial, mixed-use property, and small and mid-sized business clients across Texas.",
             highlights: [
               "Delivered the operational foundation: a full service catalog, a detailed SLA matrix, and a pricing framework spanning managed IT, infrastructure, and managed AV.",
